@@ -7,7 +7,7 @@ directorio_a_organizar = "./archivos"
 # Diccionario que define las extensiones y sus carpetas destino
 EXTENSIONES = {
     "Imagenes": [".jpg", ".jpeg", ".png", ".gif", ".webp"],
-    "Documentos": [".pdf", ".docx", ".txt", ".xlsx"],
+    "Documentos": [".pdf", ".docx", ".txt", ".xlsx", ".html"],
     "Videos": [".mp4", ".mkv", ".mov"],
     "Comprimidos": [".zip", ".rar"]
 }
